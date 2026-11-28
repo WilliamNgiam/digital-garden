@@ -1,6 +1,6 @@
 ---
 title: Welcome to my public brain!
-updated: 2026-11-02
+updated: 2026-11-04
 aliases:
   - home
 ---
@@ -11,10 +11,10 @@ I am a passionate cognitive scientist studying how we select and represent infor
 The organisation of this garden is somewhat hierarchical, loosely based on the *Theory Construction Methodology* of [Borsboom, van der Mass and Haig (2021)]([https://doi.org/10.1177/1745691620969647](https://doi.org/10.1177/1745691620969647)). There are phenomena that I seek to understand (concepts), ways that those phenomena are explained or explored by the field (models), and those explanations are supported by various sources of evidence (my own research projects, papers I have read, talks I have watched, and other miscellaneous notes).  
 
 ```
-├── 📂 concepts                # GitHub configuration and CI/CD pipelines
-├── 📂 models                   # Configuration files (environment, database, app)
-├── 📂 projects                 # Documentation, architecture, and user guides
-├── 📂 papers                   # Core application source code
-├── 📂 talks                    # Unit, integration, and end-to-end tests
+├── 📂 concepts                 # The ideas in the field - the phenomena or the frameworks
+├── 📂 models                   # The theories and formal models used to explain the phenomena
+├── 📂 projects                 # Research projects from my own lab
+├── 📂 papers                   # Notes on journal articles
+├── 📂 talks                    # Notes on research talks (online recordings, in-person, conference)
 └── index.md                    # The home page you are viewing
 ```
