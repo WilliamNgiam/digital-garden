@@ -46,3 +46,184 @@ a[data-slug] {
 .bases-card-content, .bases-card-title {
   color: var(--dark) !important;
 }
+
+/* ==========================================================================
+   Paper Annotation Callouts — Editorial Left-Accent Cards (Catppuccin)
+   ========================================================================== */
+
+:root,
+:root[saved-theme="light"] {
+  --ann-blue: 30, 102, 245;
+  --ann-yellow: 198, 125, 18;
+  --ann-green: 64, 160, 43;
+  --ann-red: 210, 15, 57;
+  --ann-peach: 220, 86, 10;
+  --ann-mauve: 136, 57, 239;
+  --ann-quote-text: rgba(76, 79, 105, 0.84);
+  --ann-bg-alpha: 0.065;
+  --ann-border-alpha: 0.14;
+}
+
+:root[saved-theme="dark"] {
+  --ann-blue: 135, 176, 249;
+  --ann-yellow: 249, 226, 175;
+  --ann-green: 166, 227, 161;
+  --ann-red: 243, 139, 168;
+  --ann-peach: 250, 179, 135;
+  --ann-mauve: 203, 166, 247;
+  --ann-quote-text: rgba(205, 214, 244, 0.82);
+  --ann-bg-alpha: 0.095;
+  --ann-border-alpha: 0.18;
+}
+
+blockquote.callout {
+  &[data-callout="note"],
+  &[data-callout="finding"],
+  &[data-callout="concept"],
+  &[data-callout="critique"],
+  &[data-callout="question"],
+  &[data-callout="idea"] {
+    --ann-rgb: var(--ann-blue);
+    --color: rgb(var(--ann-rgb));
+    --callout-color: rgb(var(--ann-rgb));
+    --bg: rgba(var(--ann-rgb), var(--ann-bg-alpha));
+    --border: rgba(var(--ann-rgb), var(--ann-border-alpha));
+
+    margin: 1.85rem 0 0.55rem 0;
+    padding: 0.75rem 1.15rem 0.85rem 1.15rem;
+    background: var(--bg);
+    background-color: var(--bg);
+    border: 1px solid var(--border);
+    border-left: 3.5px solid var(--color);
+    border-radius: 2px 7px 7px 2px;
+    box-shadow: none;
+
+    > .callout-title {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0 0 0.45rem 0;
+      margin: 0;
+      background: transparent;
+      border: none;
+      color: var(--color);
+      --icon-size: 15px;
+
+      .callout-icon {
+        width: var(--icon-size);
+        height: var(--icon-size);
+        flex: 0 0 var(--icon-size);
+        padding: 0;
+        background-color: var(--color);
+        mask-image: var(--callout-icon);
+        -webkit-mask-image: var(--callout-icon);
+        mask-size: var(--icon-size) var(--icon-size);
+        -webkit-mask-size: var(--icon-size) var(--icon-size);
+        mask-position: center;
+        -webkit-mask-position: center;
+        mask-repeat: no-repeat;
+        -webkit-mask-repeat: no-repeat;
+      }
+
+      > .callout-title-inner {
+        font-size: 0.82rem;
+        font-weight: 600;
+        letter-spacing: 0.015em;
+        line-height: 1.3;
+        color: var(--color);
+
+        > p {
+          margin: 0;
+          font-size: 0.82rem;
+          font-weight: 600;
+          letter-spacing: 0.015em;
+          line-height: 1.3;
+          color: var(--color);
+        }
+      }
+    }
+
+    > .callout-content {
+      padding: 0;
+      margin: 0;
+      background: transparent;
+      color: var(--ann-quote-text);
+      font-size: 0.95rem;
+      line-height: 1.62;
+
+      p,
+      li {
+        color: var(--ann-quote-text);
+      }
+
+      > p:first-child,
+      > blockquote:first-child {
+        margin-top: 0;
+      }
+
+      > p:last-child,
+      > blockquote:last-child {
+        margin-bottom: 0;
+      }
+
+      > blockquote {
+        margin: 0;
+        padding: 0;
+        border: none;
+      }
+
+      img {
+        display: block;
+        margin: 0.25rem 0;
+        border-radius: 5px;
+      }
+    }
+  }
+
+  &[data-callout="note"] {
+    --ann-rgb: var(--ann-blue);
+    --callout-icon: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z'/%3E%3Cpath d='m15 5 4 4'/%3E%3C/svg%3E");
+  }
+
+  &[data-callout="finding"] {
+    --ann-rgb: var(--ann-yellow);
+    --callout-icon: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z'/%3E%3C/svg%3E");
+  }
+
+  &[data-callout="concept"] {
+    --ann-rgb: var(--ann-green);
+    --callout-icon: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 7v14'/%3E%3Cpath d='M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z'/%3E%3C/svg%3E");
+  }
+
+  &[data-callout="critique"] {
+    --ann-rgb: var(--ann-red);
+    --callout-icon: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cline x1='12' x2='12' y1='8' y2='12'/%3E%3Cline x1='12' x2='12.01' y1='16' y2='16'/%3E%3C/svg%3E");
+  }
+
+  &[data-callout="question"] {
+    --ann-rgb: var(--ann-peach);
+    --callout-icon: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3'/%3E%3Cpath d='M12 17h.01'/%3E%3C/svg%3E");
+  }
+
+  &[data-callout="idea"] {
+    --ann-rgb: var(--ann-mauve);
+    --callout-icon: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5'/%3E%3Cpath d='M9 18h6'/%3E%3Cpath d='M10 22h4'/%3E%3C/svg%3E");
+  }
+}
+
+/* Tight visual pairing between a highlight callout and the comment prose directly underneath */
+article {
+  h1 + blockquote.callout,
+  h2 + blockquote.callout,
+  h3 + blockquote.callout,
+  h4 + blockquote.callout {
+    margin-top: 1rem;
+  }
+
+  blockquote.callout + p,
+  blockquote.callout + ul,
+  blockquote.callout + ol {
+    margin-top: 0.5rem;
+    line-height: 1.65;
+  }
+}

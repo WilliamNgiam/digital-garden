@@ -1,7 +1,7 @@
 ---
 updated: 2026-11-28
 ---
-Welcome to my _digital garden_ :herb:!
+# Welcome to my _digital garden_ :herb:!
 
 As a cognitive scientist and university educator, artificial intelligence (mostly large language models or LLMs) has fundamentally changed the way I conduct my teaching and research. While I see the promise of these tools in accelerating and improving research workflows, I am mindful of the dangers of cognitive deskilling from over-reliance of these tools. I am also mindful that we need to teach the next generation of scientists to think critically and retain understanding and knowledge.
 

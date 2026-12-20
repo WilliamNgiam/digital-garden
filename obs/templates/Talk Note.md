@@ -1,11 +1,9 @@
 ---
-updated:
-  - "{{date:YYYY-MM-DD HH:mm}}"
+updated: 2026-11-09
 aliases:
-author(s):
+speaker(s):
 concept(s):
 project(s):
-year:
 ---
 
 
